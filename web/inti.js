@@ -59,6 +59,7 @@ function gantiSandi(awal){form(awal?'Buat kata sandi baru':'Ganti kata sandi',[{
 if(SRV){setInterval(()=>{if(document.visibilityState==='visible')segar()},45000);addEventListener('focus',segar);addEventListener('online',segar)}
 async function boot(){
   if(SRV){ready=true;render();if(SRV.adaSesi())try{await mulai()}catch(e){if(e.code==='NET')toast(e.message,1);else if(e.code!=='AUTH')toast(e.message,1)}return}
+  if(!siap){ready=true;return}
   const r=await fetch('contoh.json');seed=await r.json();
   isi(seed);ready=true;render();
   if(!window.claude?.use)return;
