@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>e-Aset DLH Bengkalis</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="web/app.css"></head><body>
+<div id="landing">
+ <svg class="scene" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3ef"/><stop offset=".62" stop-color="#fdf3cf"/></linearGradient>
+  <g id="mang"><path d="M0 0q-4-26-18-40M0 0q4-26 18-40M0 0v-52M-18-40l-9 40M18-40l9 40" stroke="#5a4632" stroke-width="4" fill="none"/><ellipse cy="-66" rx="44" ry="28" fill="#1c7a4b"/><ellipse cx="-24" cy="-54" rx="26" ry="18" fill="#146139"/><ellipse cx="22" cy="-76" rx="26" ry="18" fill="#2c9a60"/></g>
+  <g id="wheel"><circle r="22" fill="#20292b"/><circle r="10" fill="#c9d2d0"/><circle r="3.5" fill="#20292b"/></g></defs>
+  <rect width="1200" height="760" fill="url(#sky)"/><circle cx="930" cy="330" r="58" fill="#f6c431"/>
+  <path d="M0 430q160-46 320-18t330-14 300 10 250-16v80H0z" fill="#8fc3a2"/><rect y="452" width="1200" height="110" fill="#4da3b8"/>
+  <path d="M60 492h150M330 474h210M640 506h170M900 480h190" stroke="#bfe6ec" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(330 470)"><path d="M-60 0h130l-18 26h-96z" fill="#7a3b22"/><path d="M4-4v-104L60-12zM-4-6v-84l-44 78z" fill="#fff"/><path d="M0 0v-114" stroke="#4b2a1a" stroke-width="4"/></g>
+  <use href="#mang" x="70" y="560"/><use href="#mang" x="160" y="572"/><use href="#mang" x="250" y="562"/><use href="#mang" x="1010" y="562"/><use href="#mang" x="1100" y="574"/><use href="#mang" x="1175" y="562"/>
+  <path d="M0 566q300-26 620-8t580-4v206H0z" fill="#2f9e63"/><path d="M0 640h1200v84H0z" fill="#3a4548"/><path d="M20 682h1160" stroke="#f6c431" stroke-width="5" stroke-dasharray="46 34"/>
+  <g transform="translate(560 566)"><path d="M0 8h214v74H0z" fill="#128048"/><path d="M0 8l26-34h160l28 34z" fill="#1aa05c"/><path d="M36 14v62M72 14v62M108 14v62M144 14v62M180 14v62" stroke="#0c5f35" stroke-width="5"/><path d="M220 82V18h52q14 0 20 14l12 26v24z" fill="#f6c431"/><path d="M232 28h38l14 28h-52z" fill="#cdeaf2"/><rect x="-6" y="80" width="314" height="11" fill="#20292b"/><use href="#wheel" x="44" y="94"/><use href="#wheel" x="96" y="94"/><use href="#wheel" x="262" y="94"/></g>
+  <g transform="translate(250 600)"><path d="M0 6h110l-12 48H12z" fill="#f6c431"/><path d="M-4 0h118v10H-4z" fill="#d9a50f"/><path d="M24 12l5 38M55 12v38M86 12l-5 38" stroke="#b98805" stroke-width="4"/></g>
+  <path d="M0 724h1200v36H0z" fill="#237c4c"/></svg>
+ <header><span class="brand"><img id="lg" alt="Lambang Kabupaten Bengkalis"><b>e-Aset</b></span><nav><a href="#fitur">Fitur</a><a href="#alur">Alur kerja</a></nav></header>
+ <section class="hero"><h1>e-Aset</h1><p>Sistem informasi pengelolaan barang milik daerah<br>Dinas Lingkungan Hidup Kabupaten Bengkalis</p><button class="btn big" id="masuk" data-act="login">Masuk</button></section>
+ <section class="info" id="fitur"><h2>Satu tempat untuk seluruh siklus aset dinas</h2><div class="feat" id="featlist"></div></section>
+ <section class="info alt" id="alur"><h2>Setiap permohonan melewati empat tangan</h2><ol class="steps"><li><b>Pengurus Barang</b>Mencatat aset, membuat RKBMD dan tiket, lalu mengajukan.</li><li><b>Pejabat Penatausahaan</b>Memeriksa kelengkapan dan memverifikasi atau mengembalikan.</li><li><b>Pengguna Barang</b>Kepala Dinas menyetujui atau menolak.</li><li><b>Pengurus Barang</b>Mencatat nomor SK atau BAST, dan status aset ikut berubah.</li></ol></section>
+</div>
+<div id="app" hidden></div><div id="modal"></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="web/config.js"></script><script src="web/supa.js"></script><script src="web/gambar.js"></script><script src="web/inti.js"></script><script src="web/app.js"></script></body></html>
